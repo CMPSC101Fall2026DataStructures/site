@@ -178,6 +178,17 @@ Here you will find a listing of lesson materials for the course such as slides, 
 - **Final Project Pitch One-on-Ones during lab time**: Discuss your final project ideas and progress.
   - <a href="https://forms.gle/ZhLbQjSonscG4qaZ8" target="_blank">Final Project Pitch One-on-Ones</a>
 
+## W14. Evaluation and Presentations
+
+- **Technical Leader Evaluations**: Evaluating your peers' technical contributions to the final project.
+  - <a href="https://docs.google.com/forms/d/e/1FAIpQLSc_GeIIpIrMDDSPXlq8vjwFkPFbm3EtxKhhpiXqJ1ja8a_mHA/viewform?usp=dialog" target="_blank">Technical Leader Evaluations</a>
+
+- **Learning Objectives and Course Evaluation**: Evaluating your learning objectives and the course.
+  - <a href="https://docs.google.com/forms/d/e/1FAIpQLSeRQyX1NHppfB8FPcBLRSG81K-Y1ksdBbB2G3PY3b26LEoF5Q/viewform?usp=publish-editor" target="_blank">Learning Objectives and Course Evaluation</a>
+
+- **Course Evaluations**: You should have received a mail with a link to a course evaluation. Please take this time to provide feedback on the course. Your feedback is valuable and will help improve the course for future students.
+
+
 <!-- :::{.callout-important}
 **Midterm Exam for CS101**
 
