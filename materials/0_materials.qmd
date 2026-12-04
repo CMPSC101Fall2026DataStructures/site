@@ -188,6 +188,8 @@ Here you will find a listing of lesson materials for the course such as slides, 
 
 - **Course Evaluations**: You should have received a mail with a link to a course evaluation. Please take this time to provide feedback on the course. Your feedback is valuable and will help improve the course for future students.
 
+- **Presentation Reviewer Forms**: These forms will be used to evaluate the quality of the presentations.
+  - <a href="https://forms.gle/byByYzHZCNHyD8aA9" target="_blank">Presentation Reviewer Forms</a>
 
 <!-- :::{.callout-important}
 **Midterm Exam for CS101**
